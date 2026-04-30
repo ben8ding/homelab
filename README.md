@@ -9,7 +9,7 @@ Feel free to message me if there are any questions.
 
 * Build Logs
     * [MistyIsle - 1U Hypervisor Sandbox](Buildlogs/MistyIsle/MistyIsleBuildlog.md)
-    * [CinderCove - 2U Dedicated](Buildlogs/CinderCove/CinderCoveBuildlog.md) 
+    * [CinderCove - 2U Dedicated Nas](Buildlogs/CinderCove/CinderCoveBuildlog.md) 
 
 ![Current Rack](/images/IMG_3628.jpeg)
 
