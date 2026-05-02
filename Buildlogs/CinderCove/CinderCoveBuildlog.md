@@ -35,6 +35,6 @@ The other change I made mid build was the PSU. Pictured in the image above is a 
 The FSP unit is actually quite nice, it's actually fully modular, I just ended up using all the cables anyways. Some of the higher wattage models will even have 8 Pin PCIE cables.
 I'm not actually sure the HBA fan is necessary here, as it is a 2U chassis. But since I'm using slim fans instead I decided to play it safe.
 
-My experience with the motherboard itself has been positive, save for a small hiccup with the ram stick in the wrong slot. The BMC also has a couple extra features such as bios post code logging. (Asrock BMC has the post code on the board itself). I didn't have any issues with the board not having an onboard video output.
+My experience with the motherboard itself has been positive, save for a small hiccup with the ram stick in the wrong slot (has to be in slot second from the socket, not adjacent). The BMC also has a couple extra features such as bios post code logging. (Asrock BMC has the post code on the board itself). I didn't have any issues with the board not having an onboard video output.
 
 OS setup: Proxmox with virtualized Truenas and the HBA passed through.
