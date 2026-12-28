@@ -22,7 +22,7 @@ Components:
 
 ![Figure 1](https://github.com/ben8ding/homelab/blob/main/images/CinderCove/IMG_3532.jpeg?raw=true)
 
-I actually originally intended to use a Kingston DC2000B 240GB drive as my boot drive, but unlike the Asrock motherboard, I bought this MC13-LE1 new which came with a heatsink. The DC2000B I ordered, however, came with an integrated heatsink already and I didn't feel like tearing it off so I just swapped the drives. The 7450 Pro was also overheating in the 1U chassis without a heatsink so I'd say this smacks two birds with one stone.
+The motherboard M.2 mounting solution involves screwing down the heatsink to a separate post rather than screwing down the tab at the end of the drive. Drives with built in heatsinks may require some creativity to install.
 
 ![Figure 2](https://github.com/ben8ding/homelab/blob/main/images/CinderCove/IMG_3533.jpeg?raw=true)
 
